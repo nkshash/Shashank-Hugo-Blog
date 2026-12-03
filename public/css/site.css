@@ -1,5 +1,5 @@
 @import url('https://googleapis.com');
-:root{color-scheme:dark;--ink:#ececf1;--muted:#a9a9b8;--line:#34343f;--paper:#17171c;--green:#b794f6;--wash:#212129}
+:root{color-scheme:dark;--ink:#f2f2f2;--muted:#a3a3a3;--line:#262626;--paper:#000000;--green:#60a5fa;--wash:#111111}
 *{box-sizing:border-box}html{background:var(--paper)}body{margin:0;color:var(--ink);font:16px/1.7 'DM Sans',sans-serif}
 a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
 .site-header{max-width:1060px;margin:auto;padding:25px 28px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
