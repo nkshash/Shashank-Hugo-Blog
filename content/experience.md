@@ -1,11 +1,13 @@
 ---
 title: "Experience"
-description: "Product Manager, ICICI Bank: unsecured lending and education loans."
+description: "Product Manager at ICICI Bank, June 2024 to July 2026."
 ---
 
 ## Product Manager · ICICI Bank
 
-I work on unsecured lending products, with a focus on education loan pricing, profitability, business performance and digital transformation.
+*June 2024 – July 2026*
+
+I worked on unsecured lending products, with a focus on education loan pricing, profitability, business performance and digital transformation.
 
 ### Pricing and portfolio
 
