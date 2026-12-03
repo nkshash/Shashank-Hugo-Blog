@@ -1,0 +1,15 @@
+[[groups]]
+name = "Quantitative Finance & Modelling"
+items = ["Derivatives Pricing & Options Theory", "Black–Scholes", "Heston Stochastic Volatility", "Monte Carlo Simulation", "Probability & Statistics", "Stochastic Processes & Calculus", "Financial Modelling & Risk Analysis", "Numerical Methods & Computational Finance"]
+
+[[groups]]
+name = "Programming"
+items = ["Python", "C++", "C", "MATLAB", "R", "JavaScript", "SQL", "NumPy", "pandas", "SciPy", "Scikit-learn", "TensorFlow", "PyTorch", "Keras", "OOP", "Data Structures & Algorithms"]
+
+[[groups]]
+name = "Machine Learning & AI"
+items = ["Data Analysis & Visualization", "ML Model Development", "Deep Learning", "Natural Language Processing", "Retrieval-Augmented Generation", "AI-powered Applications"]
+
+[[groups]]
+name = "Web & Blockchain"
+items = ["HTML", "CSS", "React", "Redux", "Next.js", "Flask", "Node.js", "MongoDB", "Firebase", "Ethereum", "Web3", "IPFS", "Smart Contracts", "Socket.IO"]

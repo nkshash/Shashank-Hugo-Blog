@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From Black–Scholes to Heston: Pricing NIFTY Options with Stochastic Volatility · Shashank Mishra | Quantitative Finance</title>
+  <meta name="description" content="A practical exploration of characteristic-function pricing, Fourier integration and calibration.">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="alternate" type="application/rss+xml" href="/index.xml" title="Shashank Mishra | Quantitative Finance">
+  
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Shashank Mishra</a>
+    <nav aria-label="Main navigation">
+      <a href="/about/">About</a><a href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/posts/">Articles</a><a href="/contact/">Contact</a>
+    </nav>
+  </header>
+  <main class="container">
+<article class="article">
+  <p class="eyebrow">1 December 2026 · 2 min read</p>
+  <h1>From Black–Scholes to Heston: Pricing NIFTY Options with Stochastic Volatility</h1>
+  <p class="lede">A practical exploration of characteristic-function pricing, Fourier integration and calibration.</p>
+  
+  
+  <div class="prose"><h2 id="introduction">Introduction</h2>
+<p><em>Draft this article around the research question: what changes when volatility is modelled as a stochastic process rather than a constant? Explain the scope of your NIFTY options dataset.</em></p>
+<h2 id="1-blackscholes-as-a-starting-point">1. Black–Scholes as a starting point</h2>
+<p>Introduce the assumptions and pricing framework. Explain why a single constant volatility is a restrictive benchmark for an index-option cross-section.</p>
+<h2 id="2-heston-stochastic-volatility">2. Heston stochastic volatility</h2>
+<p>Present the risk-neutral dynamics:</p>
+$$
+dS_t=(r-q)S_t\,dt+\sqrt{v_t}S_t\,dW_t^S,
+$$$$
+dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,
+\qquad dW_t^S dW_t^v=\rho\,dt.
+$$<p>Define each parameter and explain the economic role of correlation between price and variance shocks.</p>
+<h2 id="3-characteristic-function-and-fourier-pricing">3. Characteristic function and Fourier pricing</h2>
+<p>Explain the characteristic-function representation, the pricing integral and the numerical choices in your implementation. Discuss branch selection and integration accuracy only to the extent verified by your code.</p>
+<h2 id="4-batched-numerical-implementation">4. Batched numerical implementation</h2>
+<p>Explain why calibration requires repeated pricing, how batching reduces Python-loop overhead, and how you chose quadrature resolution and batch size.</p>
+<h2 id="5-market-data-and-calibration">5. Market data and calibration</h2>
+<p>Document the NSE data sources, quote-selection rules, treatment of illiquid contracts, maturity and rate conventions, dividend/carry inputs, objective function, parameter bounds and multi-start procedure.</p>
+<h2 id="6-out-of-sample-evaluation">6. Out-of-sample evaluation</h2>
+<p>Report the validation design and metrics. Explain the benchmark carefully: your reported Black–Scholes comparison uses one volatility parameter across the sample.</p>
+<h2 id="7-what-the-results-do-and-do-not-show">7. What the results do and do not show</h2>
+<p>Interpret the implied-volatility surface and pricing errors. Avoid attributing errors to market events unless you have evidence that directly tests the explanation.</p>
+<h2 id="8-limitations-and-future-work">8. Limitations and future work</h2>
+<p>Discuss parameter stability, bid–ask spreads, quote quality, numerical convergence, alternative benchmark specifications and possible extensions.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Summarise what the implementation taught you about stochastic-volatility pricing and the practical gap between model formulation and empirical evaluation.</p>
+<hr>
+<p><em>This is an editorial scaffold, not a finished article. Replace the prompts with your own derivations, implementation details, plots and verified findings before removing <code>draft: true</code>.</em></p>
+</div>
+</article>
+</main>
+  <footer class="site-footer">
+    <span>© 2026 Shashank Mishra</span>
+    <span><a href="https://github.com/nkshash">GitHub</a> · <a href="https://www.linkedin.com/in/shashank-mishra-54632820/">LinkedIn</a> · <a href="mailto:mishrashashank006@gmail.com">Email</a></span>
+  </footer>
+</body>
+</html>

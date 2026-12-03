@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Articles on Shashank Mishra | Quantitative Finance</title>
+		<link>http://localhost:1313/posts/</link>
+		<description>Recent content in Articles on Shashank Mishra | Quantitative Finance</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>From Black–Scholes to Heston: Pricing NIFTY Options with Stochastic Volatility</title>
+				<link>http://localhost:1313/posts/from-black-scholes-to-heston/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/from-black-scholes-to-heston/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;Draft this article around the research question: what changes when volatility is modelled as a stochastic process rather than a constant? Explain the scope of your NIFTY options dataset.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-blackscholes-as-a-starting-point&#34;&gt;1. Black–Scholes as a starting point&lt;/h2&gt;&#xA;&lt;p&gt;Introduce the assumptions and pricing framework. Explain why a single constant volatility is a restrictive benchmark for an index-option cross-section.&lt;/p&gt;&#xA;&lt;h2 id=&#34;2-heston-stochastic-volatility&#34;&gt;2. Heston stochastic volatility&lt;/h2&gt;&#xA;&lt;p&gt;Present the risk-neutral dynamics:&lt;/p&gt;&#xA;$$&#xA;dS_t=(r-q)S_t\,dt+\sqrt{v_t}S_t\,dW_t^S,&#xA;$$$$&#xA;dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,&#xA;\qquad dW_t^S dW_t^v=\rho\,dt.&#xA;$$&lt;p&gt;Define each parameter and explain the economic role of correlation between price and variance shocks.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

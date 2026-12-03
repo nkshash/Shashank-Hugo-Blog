@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Home on Shashank Mishra | Quantitative Finance</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content in Home on Shashank Mishra | Quantitative Finance</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Heston Model: Stochastic Volatility Option Pricing</title>
+				<link>http://localhost:1313/projects/nifty-heston/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/nifty-heston/</guid>
+				<description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;I&amp;rsquo;m studying and implementing the Heston model, in which the asset price and its variance follow correlated stochastic differential equations:&lt;/p&gt;&#xA;$$&#xA;dS_t=(r-q)S_t\,dt+\sqrt{v_t}\,S_t\,dW_t^S&#xA;$$$$&#xA;dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,\qquad dW_t^S\,dW_t^v=\rho\,dt&#xA;$$&lt;h2 id=&#34;what-im-exploring&#34;&gt;What I&amp;rsquo;m exploring&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Monte Carlo simulation of asset price and variance paths&lt;/li&gt;&#xA;&lt;li&gt;Stochastic volatility and the leverage effect&lt;/li&gt;&#xA;&lt;li&gt;Heston outputs compared with Black–Scholes&lt;/li&gt;&#xA;&lt;li&gt;Model validation using market option prices, implied volatility and Greeks&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;methodology&#34;&gt;Methodology&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Implemented the Black–Scholes model as a constant-volatility benchmark.&lt;/li&gt;&#xA;&lt;li&gt;Implemented Heston pricing using its characteristic function and Fourier integration.&lt;/li&gt;&#xA;&lt;li&gt;Developed batched pricing calculations using PyTorch.&lt;/li&gt;&#xA;&lt;li&gt;Calibrated the five Heston parameters using bounded nonlinear least squares with multiple initialisations.&lt;/li&gt;&#xA;&lt;li&gt;Evaluated pricing errors on a held-out dataset.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;validation-results&#34;&gt;Validation results&lt;/h2&gt;&#xA;&lt;p&gt;The results cover 3,178 validation quotes across five valuation dates.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>VITA AI: Healthcare Support Platform</title>
+				<link>http://localhost:1313/projects/vita-ai/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/vita-ai/</guid>
+				<description>&lt;h2 id=&#34;highlights&#34;&gt;Highlights&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Developed an AI-powered healthcare support platform&lt;/li&gt;&#xA;&lt;li&gt;Integrated conversational interactions using IBM watsonx Assistant&lt;/li&gt;&#xA;&lt;li&gt;Explored CNN-based healthcare image analysis&lt;/li&gt;&#xA;&lt;li&gt;Implemented Retrieval-Augmented Generation (RAG) capabilities&lt;/li&gt;&#xA;&lt;li&gt;Used MongoDB Atlas and Firebase for backend and data management&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>SwanShare: Decentralised File Sharing</title>
+				<link>http://localhost:1313/projects/swanshare/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/swanshare/</guid>
+				<description>&lt;h2 id=&#34;highlights&#34;&gt;Highlights&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Developed a decentralised file-sharing application&lt;/li&gt;&#xA;&lt;li&gt;Implemented AES and RSA encryption for secure file sharing&lt;/li&gt;&#xA;&lt;li&gt;Integrated IPFS and Web3Storage for decentralised file storage&lt;/li&gt;&#xA;&lt;li&gt;Used blockchain-based content identifiers&lt;/li&gt;&#xA;&lt;li&gt;Implemented real-time communication and multithreading&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>From Black–Scholes to Heston: Pricing NIFTY Options with Stochastic Volatility</title>
+				<link>http://localhost:1313/posts/from-black-scholes-to-heston/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/from-black-scholes-to-heston/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;Draft this article around the research question: what changes when volatility is modelled as a stochastic process rather than a constant? Explain the scope of your NIFTY options dataset.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-blackscholes-as-a-starting-point&#34;&gt;1. Black–Scholes as a starting point&lt;/h2&gt;&#xA;&lt;p&gt;Introduce the assumptions and pricing framework. Explain why a single constant volatility is a restrictive benchmark for an index-option cross-section.&lt;/p&gt;&#xA;&lt;h2 id=&#34;2-heston-stochastic-volatility&#34;&gt;2. Heston stochastic volatility&lt;/h2&gt;&#xA;&lt;p&gt;Present the risk-neutral dynamics:&lt;/p&gt;&#xA;$$&#xA;dS_t=(r-q)S_t\,dt+\sqrt{v_t}S_t\,dW_t^S,&#xA;$$$$&#xA;dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,&#xA;\qquad dW_t^S dW_t^v=\rho\,dt.&#xA;$$&lt;p&gt;Define each parameter and explain the economic role of correlation between price and variance shocks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>About me</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m &lt;strong&gt;Shashank Mishra&lt;/strong&gt;, a graduate of &lt;strong&gt;IIT Guwahati&lt;/strong&gt; with a B.Tech in Chemical Science and Technology and a Minor in Engineering Physics.&lt;/p&gt;&#xA;&lt;p&gt;I work as a &lt;strong&gt;Product Manager at ICICI Bank&lt;/strong&gt; on unsecured lending products. Questions of pricing, profitability and credit risk are part of that work, and my interest in quantitative finance takes me further into the mathematics: derivatives pricing, stochastic processes, financial modelling and computational finance.&lt;/p&gt;&#xA;&lt;p&gt;I also like building things. My projects range from option pricing models to an AI healthcare support platform and a decentralised file-sharing application.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Contact</title>
+				<link>http://localhost:1313/contact/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/contact/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Email:&lt;/strong&gt; &lt;a href=&#34;mailto:mishrashashank006@gmail.com&#34;&gt;mishrashashank006@gmail.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;LinkedIn:&lt;/strong&gt; &lt;a href=&#34;https://www.linkedin.com/in/shashank-mishra-54632820/&#34;&gt;Shashank Mishra&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;GitHub:&lt;/strong&gt; &lt;a href=&#34;https://github.com/nkshash&#34;&gt;nkshash&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Portfolio:&lt;/strong&gt; &lt;a href=&#34;https://chic-sherbet-f73d06.netlify.app/#about&#34;&gt;chic-sherbet-f73d06.netlify.app&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Experience</title>
+				<link>http://localhost:1313/experience/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/experience/</guid>
+				<description>&lt;h2 id=&#34;product-manager--icici-bank&#34;&gt;Product Manager · ICICI Bank&lt;/h2&gt;&#xA;&lt;p&gt;I work on unsecured lending products, with a focus on education loan pricing, profitability, business performance and digital transformation.&lt;/p&gt;&#xA;&lt;h3 id=&#34;pricing-and-portfolio&#34;&gt;Pricing and portfolio&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Developed and analysed education loan pricing frameworks covering cost of funds, net interest margins, operating expenses and credit risk&lt;/li&gt;&#xA;&lt;li&gt;Monitored portfolio profitability, pricing deviations and business performance&lt;/li&gt;&#xA;&lt;li&gt;Contributed to education loan portfolio growth through pricing and product initiatives&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;digital-lending&#34;&gt;Digital lending&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Prepared business requirements and functional specifications for digital lending workflows&lt;/li&gt;&#xA;&lt;li&gt;Coordinated with technology teams on development, testing and user acceptance testing (UAT)&lt;/li&gt;&#xA;&lt;li&gt;Worked on improvements across loan origination, sanction, disbursement and servicing&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

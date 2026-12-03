@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heston Model: Stochastic Volatility Option Pricing · Shashank Mishra | Quantitative Finance</title>
+  <meta name="description" content="Stochastic-volatility option pricing, compared against the Black–Scholes framework.">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="alternate" type="application/rss+xml" href="/index.xml" title="Shashank Mishra | Quantitative Finance">
+  
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Shashank Mishra</a>
+    <nav aria-label="Main navigation">
+      <a href="/about/">About</a><a href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/posts/">Articles</a><a href="/contact/">Contact</a>
+    </nav>
+  </header>
+  <main class="container">
+<article class="article">
+  <p class="eyebrow">Quantitative Finance</p>
+  <h1>Heston Model: Stochastic Volatility Option Pricing</h1>
+  <p class="lede">Stochastic-volatility option pricing, compared against the Black–Scholes framework.</p>
+  <ul class="tags"><li>Python</li><li>NumPy</li><li>pandas</li><li>SciPy</li><li>Matplotlib</li><li>PyTorch</li></ul>
+  <p class="links"><a href="https://github.com/nkshash/Heston-Model-Stochastic-Volatility-Based-Option-Pricing">GitHub repository ↗</a></p>
+  <div class="prose"><h2 id="overview">Overview</h2>
+<p>I&rsquo;m studying and implementing the Heston model, in which the asset price and its variance follow correlated stochastic differential equations:</p>
+$$
+dS_t=(r-q)S_t\,dt+\sqrt{v_t}\,S_t\,dW_t^S
+$$$$
+dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,\qquad dW_t^S\,dW_t^v=\rho\,dt
+$$<h2 id="what-im-exploring">What I&rsquo;m exploring</h2>
+<ul>
+<li>Monte Carlo simulation of asset price and variance paths</li>
+<li>Stochastic volatility and the leverage effect</li>
+<li>Heston outputs compared with Black–Scholes</li>
+<li>Model validation using market option prices, implied volatility and Greeks</li>
+</ul>
+<h2 id="methodology">Methodology</h2>
+<ul>
+<li>Implemented the Black–Scholes model as a constant-volatility benchmark.</li>
+<li>Implemented Heston pricing using its characteristic function and Fourier integration.</li>
+<li>Developed batched pricing calculations using PyTorch.</li>
+<li>Calibrated the five Heston parameters using bounded nonlinear least squares with multiple initialisations.</li>
+<li>Evaluated pricing errors on a held-out dataset.</li>
+</ul>
+<h2 id="validation-results">Validation results</h2>
+<p>The results cover 3,178 validation quotes across five valuation dates.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Model</th>
+					<th style="text-align: right">MAE (points)</th>
+					<th style="text-align: right">RMSE (points)</th>
+					<th style="text-align: right">Bias (points)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Heston</td>
+					<td style="text-align: right">11.81</td>
+					<td style="text-align: right">16.93</td>
+					<td style="text-align: right">-5.42</td>
+			</tr>
+			<tr>
+					<td>Black–Scholes</td>
+					<td style="text-align: right">22.27</td>
+					<td style="text-align: right">29.56</td>
+					<td style="text-align: right">-20.46</td>
+			</tr>
+	</tbody>
+</table>
+<p>The Heston model&rsquo;s MAE is approximately 47% lower than this particular single-constant-volatility Black–Scholes benchmark. This is not a comparison against a fully calibrated strike- and maturity-dependent Black–Scholes volatility surface.</p>
+<h2 id="limitations-and-next-steps">Limitations and next steps</h2>
+<p>Open questions include quote filtering, liquidity and bid–ask effects, parameter identifiability, calibration stability and quadrature convergence.</p>
+</div>
+</article>
+</main>
+  <footer class="site-footer">
+    <span>© 2026 Shashank Mishra</span>
+    <span><a href="https://github.com/nkshash">GitHub</a> · <a href="https://www.linkedin.com/in/shashank-mishra-54632820/">LinkedIn</a> · <a href="mailto:mishrashashank006@gmail.com">Email</a></span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="page-intro"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}</section>
+{{ if eq .Section "projects" }}
+<div class="cards">{{ range .Pages.ByWeight }}{{ partial "project-card.html" . }}{{ end }}</div>
+{{ else }}
+<div class="post-list">
+{{ range .Pages.ByDate.Reverse }}<article><p class="meta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p>{{  .Description  }}</p></article>
+{{ else }}<p>First article in progress: from Black–Scholes to Heston.</p>{{ end }}
+</div>
+{{ end }}
+{{ end }}

@@ -1,0 +1,7 @@
+<article class="card">
+  <p class="eyebrow">{{ .Params.kicker }}</p>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ .Description }}</p>
+  <ul class="tags">{{ range .Params.tech }}<li>{{ . }}</li>{{ end }}</ul>
+  <p class="links"><a href="{{ .RelPermalink }}">Details →</a>{{ with .Params.repo }}<a href="{{ . }}">Code ↗</a>{{ end }}{{ with .Params.demo }}<a href="{{ . }}">Demo ↗</a>{{ end }}</p>
+</article>

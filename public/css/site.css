@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{color-scheme:dark;--ink:#e6edf3;--muted:#9aa8b6;--line:#233040;--paper:#0b1118;--green:#4fd1a5;--wash:#121b26}
+*{box-sizing:border-box}html{background:var(--paper)}body{margin:0;color:var(--ink);font:16px/1.7 'DM Sans',sans-serif}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{max-width:1060px;margin:auto;padding:25px 28px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;color:var(--ink);letter-spacing:-.03em}.site-header nav{display:flex;gap:24px;font-size:.92rem}.site-header nav a{color:var(--muted)}
+.container{max-width:900px;margin:auto;padding:0 28px}.hero{padding:100px 0 82px;border-bottom:1px solid var(--line)}.eyebrow,.meta{font:500 .72rem 'DM Mono',monospace;letter-spacing:.09em;color:var(--green);text-transform:uppercase}
+h1,h2,h3{line-height:1.18;letter-spacing:-.035em}h1{font:700 clamp(2.8rem,7vw,5.1rem) 'Playfair Display',serif;max-width:800px;margin:18px 0}h2{font:700 2rem 'Playfair Display',serif}h3{font-size:1.35rem}.lede{font-size:1.22rem;color:var(--muted);max-width:690px}.actions{display:flex;align-items:center;gap:25px;margin-top:30px}.button{background:var(--green);color:#06140f;font-weight:700;padding:12px 18px;border-radius:4px}.text-link{font-weight:600}
+.section{padding:54px 0;border-bottom:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:center}.section-heading h2{margin:0 0 22px}.section-heading>a{font-size:.9rem}
+.feature-card{background:var(--wash);padding:28px 32px;border-radius:5px}.feature-card h3{font:700 1.7rem 'Playfair Display',serif}.feature-card p:last-child{max-width:720px;color:var(--muted)}
+.post-list article{padding:22px 0;border-bottom:1px solid var(--line)}.post-list h2,.post-list h3{margin:8px 0}.post-list p{color:var(--muted)}.meta{font-size:.7rem;color:var(--muted)}
+.page-intro{padding:65px 0 25px}.page-intro h1,.article h1{font-size:clamp(2.5rem,6vw,4rem)}
+.article{max-width:760px;margin:70px auto 100px}.article h1{margin:12px 0 24px}.prose{font-size:1.04rem}.prose h2{margin-top:2.5em}.prose h3{margin-top:2em}.prose blockquote{border-left:3px solid var(--green);padding-left:20px;color:var(--muted)}.prose pre{overflow:auto;background:#070c12;color:#e6edf3;border:1px solid var(--line);padding:18px;border-radius:5px;font-size:.88rem}.prose code{font-family:'DM Mono',monospace;font-size:.88em}.prose :not(pre)>code{background:var(--wash);padding:2px 5px;border-radius:3px}.prose img{max-width:100%;height:auto;border-radius:4px}.prose table{border-collapse:collapse;width:100%;font-size:.92rem}.prose th,.prose td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}.prose th{background:var(--wash)}
+.site-footer{max-width:1060px;margin:35px auto;padding:20px 28px 35px;display:flex;justify-content:space-between;color:var(--muted);font-size:.85rem}
+@media(max-width:620px){.site-header{align-items:flex-start;gap:18px;flex-direction:column}.site-header nav{gap:15px;flex-wrap:wrap}.hero{padding:65px 0}.site-footer{gap:12px;flex-direction:column}.container{padding:0 20px}.feature-card{padding:22px}}
+
+h1{overflow-wrap:break-word}.hero h1{font-size:clamp(2.3rem,5.5vw,3.9rem)}
+.site-header nav a:hover{color:var(--green)}
+.cards{display:grid;gap:18px}.card{background:var(--wash);border:1px solid var(--line);border-radius:8px;padding:24px 28px}.card:hover{border-color:var(--green)}.card h3{margin:6px 0 8px}.card h3 a{color:var(--ink)}.card p{color:var(--muted);margin:8px 0}.card .eyebrow{color:var(--green);margin:0}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:14px 0}.tags li{font:500 .72rem 'DM Mono',monospace;border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:3px 10px;border-radius:99px}
+.links{display:flex;flex-wrap:wrap;gap:20px;font-weight:600;font-size:.92rem}
+.skill-group h3{font-size:1.02rem;margin:22px 0 0}.learning{padding-left:20px;color:var(--muted)}.learning li::marker{color:var(--green)}
+.prose table{display:block;overflow-x:auto}mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}

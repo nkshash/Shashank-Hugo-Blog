@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Projects on Shashank Mishra | Quantitative Finance</title>
+		<link>http://localhost:1313/projects/</link>
+		<description>Recent content in Projects on Shashank Mishra | Quantitative Finance</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Heston Model: Stochastic Volatility Option Pricing</title>
+				<link>http://localhost:1313/projects/nifty-heston/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/nifty-heston/</guid>
+				<description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;I&amp;rsquo;m studying and implementing the Heston model, in which the asset price and its variance follow correlated stochastic differential equations:&lt;/p&gt;&#xA;$$&#xA;dS_t=(r-q)S_t\,dt+\sqrt{v_t}\,S_t\,dW_t^S&#xA;$$$$&#xA;dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,\qquad dW_t^S\,dW_t^v=\rho\,dt&#xA;$$&lt;h2 id=&#34;what-im-exploring&#34;&gt;What I&amp;rsquo;m exploring&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Monte Carlo simulation of asset price and variance paths&lt;/li&gt;&#xA;&lt;li&gt;Stochastic volatility and the leverage effect&lt;/li&gt;&#xA;&lt;li&gt;Heston outputs compared with Black–Scholes&lt;/li&gt;&#xA;&lt;li&gt;Model validation using market option prices, implied volatility and Greeks&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;methodology&#34;&gt;Methodology&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Implemented the Black–Scholes model as a constant-volatility benchmark.&lt;/li&gt;&#xA;&lt;li&gt;Implemented Heston pricing using its characteristic function and Fourier integration.&lt;/li&gt;&#xA;&lt;li&gt;Developed batched pricing calculations using PyTorch.&lt;/li&gt;&#xA;&lt;li&gt;Calibrated the five Heston parameters using bounded nonlinear least squares with multiple initialisations.&lt;/li&gt;&#xA;&lt;li&gt;Evaluated pricing errors on a held-out dataset.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;validation-results&#34;&gt;Validation results&lt;/h2&gt;&#xA;&lt;p&gt;The results cover 3,178 validation quotes across five valuation dates.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>VITA AI: Healthcare Support Platform</title>
+				<link>http://localhost:1313/projects/vita-ai/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/vita-ai/</guid>
+				<description>&lt;h2 id=&#34;highlights&#34;&gt;Highlights&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Developed an AI-powered healthcare support platform&lt;/li&gt;&#xA;&lt;li&gt;Integrated conversational interactions using IBM watsonx Assistant&lt;/li&gt;&#xA;&lt;li&gt;Explored CNN-based healthcare image analysis&lt;/li&gt;&#xA;&lt;li&gt;Implemented Retrieval-Augmented Generation (RAG) capabilities&lt;/li&gt;&#xA;&lt;li&gt;Used MongoDB Atlas and Firebase for backend and data management&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>SwanShare: Decentralised File Sharing</title>
+				<link>http://localhost:1313/projects/swanshare/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/swanshare/</guid>
+				<description>&lt;h2 id=&#34;highlights&#34;&gt;Highlights&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Developed a decentralised file-sharing application&lt;/li&gt;&#xA;&lt;li&gt;Implemented AES and RSA encryption for secure file sharing&lt;/li&gt;&#xA;&lt;li&gt;Integrated IPFS and Web3Storage for decentralised file storage&lt;/li&gt;&#xA;&lt;li&gt;Used blockchain-based content identifiers&lt;/li&gt;&#xA;&lt;li&gt;Implemented real-time communication and multithreading&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

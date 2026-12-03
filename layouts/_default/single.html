@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article class="article">
+  {{ if eq .Section "posts" }}<p class="eyebrow">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p>{{ else }}{{ with .Params.kicker }}<p class="eyebrow">{{ . }}</p>{{ end }}{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+  {{ with .Params.tech }}<ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+  {{ if or .Params.repo .Params.demo }}<p class="links">{{ with .Params.repo }}<a href="{{ . }}">GitHub repository ↗</a>{{ end }}{{ with .Params.demo }}<a href="{{ . }}">Project demo ↗</a>{{ end }}</p>{{ end }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}
