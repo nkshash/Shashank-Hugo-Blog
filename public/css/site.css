@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+@import url('https://googleapis.com');
 :root{color-scheme:dark;--ink:#e6edf3;--muted:#9aa8b6;--line:#233040;--paper:#0b1118;--green:#4fd1a5;--wash:#121b26}
 *{box-sizing:border-box}html{background:var(--paper)}body{margin:0;color:var(--ink);font:16px/1.7 'DM Sans',sans-serif}
 a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
@@ -21,3 +21,6 @@ h1{overflow-wrap:break-word}.hero h1{font-size:clamp(2.3rem,5.5vw,3.9rem)}
 .links{display:flex;flex-wrap:wrap;gap:20px;font-weight:600;font-size:.92rem}
 .skill-group h3{font-size:1.02rem;margin:22px 0 0}.learning{padding-left:20px;color:var(--muted)}.learning li::marker{color:var(--green)}
 .prose table{display:block;overflow-x:auto}mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+body, h1, h2, h3, code, pre {
+  font-family: 'Open Sans', sans-serif;
+}
