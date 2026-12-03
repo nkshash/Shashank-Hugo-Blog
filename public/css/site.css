@@ -1,5 +1,14 @@
 @import url('https://googleapis.com');
-:root{color-scheme:dark;--ink:#e6edf3;--muted:#9aa8b6;--line:#233040;--paper:#0b1118;--green:#4fd1a5;--wash:#121b26}
+:root {
+  color-scheme: dark;
+  --paper: #0a0a0a;   /* Pure near-black background (was #0b1118) */
+  --wash: #141414;    /* Elevated card/surface gray (was #121b26) */
+  --line: #262626;    /* Subtle neutral border (was #233040) */
+  --ink: #f0f0f0;     /* Crisp off-white text (was #e6edf3) */
+  --muted: #999999;   /* Neutral secondary text (was #9aa8b6) */
+  --green: #4fd1a5;   /* Kept your mint green—it pops nicely on true black */
+  --blue: #58a6ff;    /* Added a vibrant, high-contrast sky blue accent */
+}
 *{box-sizing:border-box}html{background:var(--paper)}body{margin:0;color:var(--ink);font:16px/1.7 'DM Sans',sans-serif}
 a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
 .site-header{max-width:1060px;margin:auto;padding:25px 28px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
