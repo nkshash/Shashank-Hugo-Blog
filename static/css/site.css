@@ -1,14 +1,14 @@
 :root {
   color-scheme: dark;
-  --ink: #ffffff;
-  --muted: #e0e0e0;
-  --line: #858585;
-  --paper: #000000;
-  --surface: #000000;
-  --wash: #151515;
-  --link: #00e5ff;
-  --focus: #ffff00;
-  --focus-ink: #000000;
+  --ink: #f3f4f6;        /* Crisp off-white: stops text halation */
+  --muted: #a1a1aa;      /* Softer zinc gray for secondary descriptions */
+  --line: #27272a;       /* Subtle dark border so content stands out over lines */
+  --paper: #09090b;      /* Deep obsidian instead of harsh pure black */
+  --surface: #09090b;
+  --wash: #121215;       /* Slightly elevated card surface */
+  --link: #38bdf8;       /* Clean sky-cyan for links */
+  --focus: #facc15;      /* Warm amber-yellow: keeps the punch without neon glare */
+  --focus-ink: #09090b;
 }
 
 * { box-sizing: border-box; }
