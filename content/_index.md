@@ -1,7 +1,7 @@
 ---
 title: "Home"
 headline: "Hi, I'm Shashank. I price risk and build the tools around it."
-intro: "IIT Guwahati graduate and Product Manager at ICICI Bank, where I work on lending products and education loan pricing. Outside the day job I study derivatives pricing and stochastic volatility, and build software and machine learning projects."
+intro: "IIT Guwahati graduate and former Product Manager at ICICI Bank (June 2024 – July 2026), where I worked on lending products and education loan pricing. I study derivatives pricing and stochastic volatility, and build software and machine learning projects."
 learning:
   - "Strengthening foundations in probability, statistics and stochastic calculus"
   - "Implementing quantitative finance models in Python"
