@@ -1,7 +1,7 @@
 ---
 title: "From Black–Scholes to Heston: Pricing NIFTY Options with Stochastic Volatility"
-date: 2026-12-01
-draft: true
+date: 2026-12-04
+draft: false
 description: "A practical exploration of characteristic-function pricing, Fourier integration and calibration."
 math: true
 ---
