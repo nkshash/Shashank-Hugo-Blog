@@ -59,4 +59,4 @@ Summarise what the implementation taught you about stochastic-volatility pricing
 
 ---
 
-*This is an editorial scaffold, not a finished article. Replace the prompts with your own derivations, implementation details, plots and verified findings before removing `draft: true`.*
+*This is an editorial scaffold, not a finished article. Replace the prompts with your own derivations, implementation details, plots and verified findings before removing `draft: false`.*
