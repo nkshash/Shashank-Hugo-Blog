@@ -9,7 +9,7 @@ enableRobotsTXT = true
 [params]
   description = "Shashank Mishra: projects and writing in quantitative finance, derivatives pricing, machine learning and financial technology."
   author = "Shashank Mishra"
-  tagline = "Quantitative Finance · Software Development · Machine Learning · FinTech"
+  tagline = "Quantitative Finance · Product Management"
   github = "https://github.com/nkshash"
   linkedin = "https://www.linkedin.com/in/shashank-mishra-54632820/"
   email = "mishrashashank006@gmail.com"
