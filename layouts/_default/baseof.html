@@ -42,18 +42,16 @@
     let observer;
 
     window.showCarbonFallback = () => {
-      if (badge.dataset.fallbackShown) return;
+  const value = badge.querySelector("#wcb_g");
+  const detail = badge.querySelector("#wcb_2");
 
-      badge.dataset.fallbackShown = "true";
-      observer.disconnect();
-      badge.innerHTML = `
-        <div class="carbon-fallback">
-          <p>This is cleaner than <strong>100%</strong> of all web pages globally.</p>
-          <p>Nice! Less than <strong>0.01g of CO<sub>2</sub></strong> is produced every time someone visits this web page.</p>
-          <small>Last tested by Website Carbon on December 15, 2026.</small>
-        </div>
-      `;
-    };
+  if (!value || !detail) return;
+
+  value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
+  detail.textContent = "Cleaner than 100% of all web pages globally.";
+
+  observer.disconnect();
+};
 
     observer = new MutationObserver(() => {
       if (badge.textContent.includes("No Result")) {
