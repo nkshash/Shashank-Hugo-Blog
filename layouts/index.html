@@ -25,5 +25,21 @@
   <div class="section-heading"><h2>Latest articles</h2><a href="{{ "posts/" | relURL }}">All articles →</a></div>
   <div class="post-list">{{ range first 4 . }}<article><p class="meta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Summary }}</p></article>{{ end }}</div>
 </section>
+<p>Visits: <span id="gc-total">Loading…</span></p>
+
+<script>
+  fetch("https://nkshashblog.goatcounter.com/counter/TOTAL.json")
+    .then(response => {
+      if (!response.ok) throw new Error("Could not load visit count");
+      return response.json();
+    })
+    .then(data => {
+      document.getElementById("gc-total").textContent = data.count;
+    })
+    .catch(error => {
+      document.getElementById("gc-total").textContent = "Unavailable";
+      console.error(error);
+    });
+</script>
 {{ end }}
 {{ end }}
