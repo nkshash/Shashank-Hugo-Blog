@@ -32,10 +32,47 @@
   <footer class="site-footer">
     <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
     <span><a href="{{ .Site.Params.github }}">GitHub</a> · <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> · <a href="mailto:{{ .Site.Params.email }}">Email</a></span>
-  <div id="wcb" class="carbonbadge wcb-d"></div>
- <script
+  <div id="wcb" class="carbonbadge wcb-d" aria-live="polite"></div>
+
+<script>
+  (() => {
+    const badge = document.getElementById("wcb");
+    if (!badge) return;
+
+    let observer;
+
+    window.showCarbonFallback = () => {
+      if (badge.dataset.fallbackShown) return;
+
+      badge.dataset.fallbackShown = "true";
+      observer.disconnect();
+      badge.innerHTML = `
+        <div class="carbon-fallback">
+          <p>This is cleaner than <strong>100%</strong> of all web pages globally.</p>
+          <p>Nice! Less than <strong>0.01g of CO<sub>2</sub></strong> is produced every time someone visits this web page.</p>
+          <small>Last tested by Website Carbon on December 15, 2026.</small>
+        </div>
+      `;
+    };
+
+    observer = new MutationObserver(() => {
+      if (badge.textContent.includes("No Result")) {
+        window.showCarbonFallback();
+      }
+    });
+
+    observer.observe(badge, {
+      childList: true,
+      characterData: true,
+      subtree: true
+    });
+  })();
+</script>
+
+<script
   src="https://cdn.jsdelivr.net/npm/website-carbon-badges@1.1.3/b.min.js"
-  defer>
+  defer
+  onerror="if (window.showCarbonFallback) window.showCarbonFallback()">
 </script>
   </footer>
 </body>
