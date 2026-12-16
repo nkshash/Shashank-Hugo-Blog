@@ -30,6 +30,9 @@
   </header>
   <main class="container">{{ block "main" . }}{{ end }}</main>
   <footer class="site-footer">
+    <span class="button" role="status" aria-live="polite">
+  Visits: <strong id="gc-total">100</strong>
+</span>
     <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
     <span><a href="{{ .Site.Params.github }}">GitHub</a> · <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> · <a href="mailto:{{ .Site.Params.email }}">Email</a></span>
   <div id="wcb" class="button carbon-result" aria-live="polite"></div>
