@@ -42,14 +42,15 @@
     <span class="button" role="status" aria-live="polite">
       Visits: <strong id="gc-total">…</strong>
     </span>
+    
+
+    <div id="wcb" class="carbonbadge wcb-d" aria-live="polite"></div>
     <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
     <span>
       <a href="{{ .Site.Params.github }}">GitHub</a> ·
       <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> ·
       <a href="mailto:{{ .Site.Params.email }}">Email</a>
     </span>
-
-    <div id="wcb" class="carbonbadge wcb-d" aria-live="polite"></div>
   </footer>
 
   <script>
@@ -69,34 +70,36 @@
   </script>
 
   <script>
-    (() => {
-      const badge = document.getElementById("wcb");
-      let observer;
+   (() => {
+  const badge = document.getElementById("wcb");
+  if (!badge) return;
 
-      window.showCarbonFallback = () => {
-        observer.disconnect();
-        badge.classList.add("carbon-static");
-        badge.innerHTML = `
-          <span class="carbon-percent-button">100%</span>
-          <span class="carbon-result-text">
-            Cleaner than all web pages globally.<br>
-            Less than 0.01g of CO<sub>2</sub> is produced per visit.
-          </span>
-        `;
-      };
+  let observer;
 
-      observer = new MutationObserver(() => {
-        if (badge.textContent.includes("No Result")) {
-          window.showCarbonFallback();
-        }
-      });
+  window.showCarbonFallback = () => {
+    const value = badge.querySelector("#wcb_g");
+    const detail = badge.querySelector("#wcb_2");
 
-      observer.observe(badge, {
-        childList: true,
-        characterData: true,
-        subtree: true
-      });
-    })();
+    if (!value || !detail) return;
+
+    value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
+    detail.textContent = "Cleaner than 100% of pages tested.";
+
+    observer.disconnect();
+  };
+
+  observer = new MutationObserver(() => {
+    if (badge.textContent.includes("No Result")) {
+      window.showCarbonFallback();
+    }
+  });
+
+  observer.observe(badge, {
+    childList: true,
+    characterData: true,
+    subtree: true
+  });
+})();
   </script>
 
   <script
