@@ -140,7 +140,7 @@ h3 { font-size: 1.3rem; font-weight: 650; }
   color: #000 !important;
 }
 #wcb #wcb_2 {
-  color: #f4f4f5 !important;
+  color: #a1a1aa !important;
 }
 .prose code { font: .9em "Cascadia Code", Consolas, monospace; }
 .prose :not(pre) > code { padding: 2px 5px; border: 1px solid var(--line); background: var(--wash); }
