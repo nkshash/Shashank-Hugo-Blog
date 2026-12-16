@@ -8,18 +8,25 @@
   <meta name="description" content="{{ .Description | default .Site.Params.description }}">
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
   <link rel="alternate" type="application/rss+xml" href="{{ "index.xml" | relURL }}" title="{{ .Site.Title }}">
+
   {{ if .Params.math }}
   <script>
-    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      svg: { fontCache: 'global' }
+    };
   </script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-
   {{ end }}
-    <script
-  data-goatcounter="https://nkshashblog.goatcounter.com/count"
-  async
-  src="https://gc.zgo.at/count.js">
-</script>
+
+  <script
+    data-goatcounter="https://nkshashblog.goatcounter.com/count"
+    async
+    src="https://gc.zgo.at/count.js">
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -28,65 +35,74 @@
       {{ range .Site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
     </nav>
   </header>
+
   <main class="container">{{ block "main" . }}{{ end }}</main>
+
   <footer class="site-footer">
     <span class="button" role="status" aria-live="polite">
-  Visits: <strong id="gc-total">100</strong>
-</span>
+      Visits: <strong id="gc-total">…</strong>
+    </span>
     <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
-    <span><a href="{{ .Site.Params.github }}">GitHub</a> · <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> · <a href="mailto:{{ .Site.Params.email }}">Email</a></span>
-<script>
-  const visitTotal = document.getElementById("gc-total");
+    <span>
+      <a href="{{ .Site.Params.github }}">GitHub</a> ·
+      <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> ·
+      <a href="mailto:{{ .Site.Params.email }}">Email</a>
+    </span>
 
-  fetch("https://nkshashblog.goatcounter.com/counter/TOTAL.json")
-    .then(response => {
-      if (!response.ok) throw new Error("Could not load visit total");
-      return response.json();
-    })
-    .then(data => {
-      visitTotal.textContent = data.count;
-    })
-    .catch(() => {
-      visitTotal.textContent = "Unavailable";
-    });
-</script>
-
-<script>
-  (() => {
-    const badge = document.getElementById("wcb");
-    let observer;
-
-    window.showCarbonFallback = () => {
-      observer.disconnect();
-      badge.classList.add("carbon-static");
-      badge.innerHTML = `
-        <span class="carbon-percent-button">100%</span>
-        <span class="carbon-result-text">
-          Cleaner than all web pages globally.<br>
-          Less than 0.01g of CO<sub>2</sub> is produced per visit.
-        </span>
-      `;
-    };
-
-    observer = new MutationObserver(() => {
-      if (badge.textContent.includes("No Result")) {
-        window.showCarbonFallback();
-      }
-    });
-
-    observer.observe(badge, {
-      childList: true,
-      characterData: true,
-      subtree: true
-    });
-  })();
-</script>
-
-<script
-  src="https://cdn.jsdelivr.net/npm/website-carbon-badges@1.1.3/b.min.js"
-  defer
-  onerror="if (window.showCarbonFallback) window.showCarbonFallback()">
-</script>
+    <div id="wcb" class="carbonbadge wcb-d" aria-live="polite"></div>
   </footer>
+
+  <script>
+    const visitTotal = document.getElementById("gc-total");
+
+    fetch("https://nkshashblog.goatcounter.com/counter/TOTAL.json")
+      .then(response => {
+        if (!response.ok) throw new Error("Could not load visit total");
+        return response.json();
+      })
+      .then(data => {
+        visitTotal.textContent = data.count;
+      })
+      .catch(() => {
+        visitTotal.textContent = "Unavailable";
+      });
+  </script>
+
+  <script>
+    (() => {
+      const badge = document.getElementById("wcb");
+      let observer;
+
+      window.showCarbonFallback = () => {
+        observer.disconnect();
+        badge.classList.add("carbon-static");
+        badge.innerHTML = `
+          <span class="carbon-percent-button">100%</span>
+          <span class="carbon-result-text">
+            Cleaner than all web pages globally.<br>
+            Less than 0.01g of CO<sub>2</sub> is produced per visit.
+          </span>
+        `;
+      };
+
+      observer = new MutationObserver(() => {
+        if (badge.textContent.includes("No Result")) {
+          window.showCarbonFallback();
+        }
+      });
+
+      observer.observe(badge, {
+        childList: true,
+        characterData: true,
+        subtree: true
+      });
+    })();
+  </script>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/website-carbon-badges@1.1.3/b.min.js"
+    defer
+    onerror="if (window.showCarbonFallback) window.showCarbonFallback()">
+  </script>
 </body>
 </html>
