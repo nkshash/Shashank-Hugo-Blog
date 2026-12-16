@@ -35,26 +35,38 @@
 </span>
     <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
     <span><a href="{{ .Site.Params.github }}">GitHub</a> · <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> · <a href="mailto:{{ .Site.Params.email }}">Email</a></span>
-  <div id="wcb" class="button carbon-result" aria-live="polite"></div>
+<script>
+  const visitTotal = document.getElementById("gc-total");
+
+  fetch("https://nkshashblog.goatcounter.com/counter/TOTAL.json")
+    .then(response => {
+      if (!response.ok) throw new Error("Could not load visit total");
+      return response.json();
+    })
+    .then(data => {
+      visitTotal.textContent = data.count;
+    })
+    .catch(() => {
+      visitTotal.textContent = "Unavailable";
+    });
+</script>
 
 <script>
   (() => {
     const badge = document.getElementById("wcb");
-    if (!badge) return;
-
     let observer;
 
     window.showCarbonFallback = () => {
-  const value = badge.querySelector("#wcb_g");
-  const detail = badge.querySelector("#wcb_2");
-
-  if (!value || !detail) return;
-
-  value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
-  detail.textContent = "Cleaner than 100% of all web pages globally.";
-
-  observer.disconnect();
-};
+      observer.disconnect();
+      badge.classList.add("carbon-static");
+      badge.innerHTML = `
+        <span class="carbon-percent-button">100%</span>
+        <span class="carbon-result-text">
+          Cleaner than all web pages globally.<br>
+          Less than 0.01g of CO<sub>2</sub> is produced per visit.
+        </span>
+      `;
+    };
 
     observer = new MutationObserver(() => {
       if (badge.textContent.includes("No Result")) {
