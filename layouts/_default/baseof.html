@@ -42,50 +42,65 @@
     <span class="button" role="status" aria-live="polite">
       Visits: <strong id="gc-total">…</strong>
     </span>
-    
 
     <div id="wcb" class="carbonbadge wcb-d" aria-live="polite"></div>
-    <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
-    <span>
-      <a href="{{ .Site.Params.github }}">GitHub</a> ·
-      <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> ·
-      <a href="mailto:{{ .Site.Params.email }}">Email</a>
-    </span>
+
+    <div class="footer-meta">
+      <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
+      <span>
+        <a href="{{ .Site.Params.github }}">GitHub</a> ·
+        <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> ·
+        <a href="mailto:{{ .Site.Params.email }}">Email</a>
+      </span>
+    </div>
   </footer>
 
-  
   <script>
-   (() => {
-  const badge = document.getElementById("wcb");
-  if (!badge) return;
+    const visitTotal = document.getElementById("gc-total");
 
-  let observer;
+    fetch("https://nkshashblog.goatcounter.com/counter/TOTAL.json")
+      .then(response => {
+        if (!response.ok) throw new Error("Could not load visit total");
+        return response.json();
+      })
+      .then(data => {
+        visitTotal.textContent = data.count;
+      })
+      .catch(() => {
+        visitTotal.textContent = "Unavailable";
+      });
+  </script>
 
-  window.showCarbonFallback = () => {
-    const value = badge.querySelector("#wcb_g");
-    const detail = badge.querySelector("#wcb_2");
+  <script>
+    (() => {
+      const badge = document.getElementById("wcb");
+      if (!badge) return;
 
-    if (!value || !detail) return;
-    
-value.classList.add("carbon-fallback-value");
-value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
-    detail.textContent = "Cleaner than 100% of pages tested.";
+      let observer;
 
-    observer.disconnect();
-  };
+      window.showCarbonFallback = () => {
+        const value = badge.querySelector("#wcb_g");
+        const detail = badge.querySelector("#wcb_2");
+        if (!value || !detail) return;
 
-  observer = new MutationObserver(() => {
-    if (badge.textContent.includes("No Result")) {
-      window.showCarbonFallback();
-    }
-  });
+        value.classList.add("carbon-fallback-value");
+        value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
+        detail.textContent = "Cleaner than 100% of pages tested.";
+        observer.disconnect();
+      };
 
-  observer.observe(badge, {
-    childList: true,
-    characterData: true,
-    subtree: true
-  });
-})();
+      observer = new MutationObserver(() => {
+        if (badge.textContent.includes("No Result")) {
+          window.showCarbonFallback();
+        }
+      });
+
+      observer.observe(badge, {
+        childList: true,
+        characterData: true,
+        subtree: true
+      });
+    })();
   </script>
 
   <script
