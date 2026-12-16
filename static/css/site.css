@@ -127,10 +127,16 @@ h3 { font-size: 1.3rem; font-weight: 650; }
 
 
 
-#wcb #wcb_g.carbon-fallback-value {
-  background: #fff;
-  color: #000;
-  border-color: #fff;
+#wcb #wcb_g,
+#wcb #wcb_a {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
+}
+
+#wcb #wcb_a:hover {
+  background: #fff !important;
+  color: #000 !important;
 }
 .prose code { font: .9em "Cascadia Code", Consolas, monospace; }
 .prose :not(pre) > code { padding: 2px 5px; border: 1px solid var(--line); background: var(--wash); }
