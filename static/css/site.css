@@ -127,7 +127,12 @@ h3 { font-size: 1.3rem; font-weight: 650; }
   font-size: .88rem;
 }
 
-
+.button.visit-badge,
+.button.visit-badge:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
 
 
 #wcb #wcb_g,
