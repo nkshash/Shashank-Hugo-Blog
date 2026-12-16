@@ -53,22 +53,7 @@
     </span>
   </footer>
 
-  <script>
-    const visitTotal = document.getElementById("gc-total");
-
-    fetch("https://nkshashblog.goatcounter.com/counter/TOTAL.json")
-      .then(response => {
-        if (!response.ok) throw new Error("Could not load visit total");
-        return response.json();
-      })
-      .then(data => {
-        visitTotal.textContent = data.count;
-      })
-      .catch(() => {
-        visitTotal.textContent = "Unavailable";
-      });
-  </script>
-
+  
   <script>
    (() => {
   const badge = document.getElementById("wcb");
