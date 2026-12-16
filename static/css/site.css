@@ -137,6 +137,27 @@ h3 { font-size: 1.3rem; font-weight: 650; }
 .carbon-fallback small {
   opacity: 0.8;
 }
+.carbon-static {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.carbon-percent-button {
+  display: inline-block;
+  padding: 3px 10px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.carbon-result-text {
+  color: var(--ink);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
 .prose code { font: .9em "Cascadia Code", Consolas, monospace; }
 .prose :not(pre) > code { padding: 2px 5px; border: 1px solid var(--line); background: var(--wash); }
 .prose img { max-width: 100%; height: auto; border: 2px solid var(--line); border-radius: 4px; }
