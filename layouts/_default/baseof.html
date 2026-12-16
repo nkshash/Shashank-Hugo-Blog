@@ -39,13 +39,12 @@
   <main class="container">{{ block "main" . }}{{ end }}</main>
 
   <footer class="site-footer">
-    <span class="button visit-badge" role="status" aria-live="polite">
-  Visits: <strong id="gc-total">…</strong>
-</span>
+    
 
-    <span>Page views: <strong id="gc-total">…</strong></span>
 
     <div class="footer-meta">
+      <span>Page views: <strong id="gc-total">…</strong></span>
+    <div id="wcb" class="carbonbadge wcb-d" aria-live="polite"></div>
       <span>© {{ now.Year }} {{ .Site.Params.author }}</span>
       <span>
         <a href="{{ .Site.Params.github }}">GitHub</a> ·
