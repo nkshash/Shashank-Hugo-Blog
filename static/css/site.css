@@ -127,11 +127,12 @@ h3 { font-size: 1.3rem; font-weight: 650; }
   font-size: .88rem;
 }
 
-.button.visit-badge,
-.button.visit-badge:hover {
-  background: #fff;
-  color: #000;
-  border-color: #fff;
+.site-footer .button.visit-badge,
+.site-footer .button.visit-badge:hover,
+.site-footer .button.visit-badge strong {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
 }
 
 
