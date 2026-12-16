@@ -169,6 +169,7 @@ mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
   justify-content: space-between;
   color: var(--muted);
   font-size: .88rem;
+  align-items: center;
 }
 
 @media (max-width: 620px) {
