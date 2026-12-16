@@ -81,8 +81,9 @@
     const detail = badge.querySelector("#wcb_2");
 
     if (!value || !detail) return;
-
-    value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
+    
+value.classList.add("carbon-fallback-value");
+value.innerHTML = "&lt;0.01g of CO<sub>2</sub>/view";
     detail.textContent = "Cleaner than 100% of pages tested.";
 
     observer.disconnect();
