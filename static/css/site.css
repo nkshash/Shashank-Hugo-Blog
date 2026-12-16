@@ -125,13 +125,7 @@ h3 { font-size: 1.3rem; font-weight: 650; }
   font-size: .88rem;
 }
 
-.site-footer .button.visit-badge,
-.site-footer .button.visit-badge:hover,
-.site-footer .button.visit-badge strong {
-  background: #fff !important;
-  color: #000 !important;
-  border-color: #fff !important;
-}
+
 
 
 #wcb #wcb_g,
@@ -195,12 +189,6 @@ mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
   .actions { flex-wrap: wrap; }
 }
 
-.site-footer .button.visit-badge,
-.site-footer .button.visit-badge:hover {
-  background: #fff;
-  color: #000;
-  border-color: #fff;
-}
 
 .site-footer .button.visit-badge strong {
   color: #000;
