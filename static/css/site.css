@@ -70,13 +70,16 @@ h3 { font-size: 1.3rem; font-weight: 650; }
 .actions { display: flex; align-items: center; gap: 25px; margin-top: 30px; }
 .button {
   display: inline-block;
-  padding: 11px 18px;
+  padding: 5px 5px;
   border: 2px solid var(--focus);
   border-radius: 4px;
   background: var(--focus);
   color: #000;
   font-weight: 700;
   text-decoration: none;
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
 }
 .button:hover { background: #000; color: var(--focus); }
 .text-link { font-weight: 650; }
