@@ -139,6 +139,9 @@ h3 { font-size: 1.3rem; font-weight: 650; }
   background: #fff !important;
   color: #000 !important;
 }
+#wcb #wcb_2 {
+  color: #27272a !important;
+}
 .prose code { font: .9em "Cascadia Code", Consolas, monospace; }
 .prose :not(pre) > code { padding: 2px 5px; border: 1px solid var(--line); background: var(--wash); }
 .prose img { max-width: 100%; height: auto; border: 2px solid var(--line); border-radius: 4px; }
