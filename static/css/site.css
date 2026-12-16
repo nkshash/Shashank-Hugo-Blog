@@ -123,40 +123,14 @@ h3 { font-size: 1.3rem; font-weight: 650; }
   color: var(--ink);
   font-size: .88rem;
 }
-.carbon-fallback {
-  color: inherit;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  text-align: center;
-}
 
-.carbon-fallback p {
-  margin: 0.25rem 0;
-}
 
-.carbon-fallback small {
-  opacity: 0.8;
-}
-.carbon-static {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-}
 
-.carbon-percent-button {
-  display: inline-block;
-  padding: 3px 10px;
-  border: 1px solid var(--ink);
-  border-radius: 4px;
-  background: var(--paper);
-  color: var(--ink);
-  font-weight: 700;
-}
 
-.carbon-result-text {
-  color: var(--ink);
-  font-size: 0.9rem;
-  line-height: 1.5;
+#wcb #wcb_g.carbon-fallback-value {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
 }
 .prose code { font: .9em "Cascadia Code", Consolas, monospace; }
 .prose :not(pre) > code { padding: 2px 5px; border: 1px solid var(--line); background: var(--wash); }
