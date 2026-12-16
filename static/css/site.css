@@ -196,3 +196,15 @@ mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
   .feature-card, .card { padding: 22px; }
   .actions { flex-wrap: wrap; }
 }
+
+.site-footer .visit-badge,
+.site-footer .visit-badge:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.site-footer .visit-badge strong {
+  color: #000;
+}
+
