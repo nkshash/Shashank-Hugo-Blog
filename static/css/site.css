@@ -110,7 +110,7 @@ h3 { font-size: 1.3rem; font-weight: 650; }
 .page-intro h1, .article h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
 .article { max-width: 760px; margin: 70px auto 100px; }
 .article h1 { margin: 12px 0 24px; }
-
+.more-projects { margin-top: 22px; }
 .prose { font-size: 1.04rem; }
 .prose h2 { margin-top: 2.5em; }
 .prose h3 { margin-top: 2em; }
