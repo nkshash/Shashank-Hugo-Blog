@@ -7,7 +7,11 @@
 </section>
 <section class="section">
   <div class="section-heading"><h2>Projects</h2><a href="{{ "projects/" | relURL }}">All projects →</a></div>
-  <div class="cards">{{ range (where .Site.RegularPages "Section" "projects").ByWeight }}{{ partial "project-card.html" . }}{{ end }}</div>
+  {{ $projects := (where .Site.RegularPages "Section" "projects").ByWeight }}
+  <div class="cards">{{ range first 3 $projects }}{{ partial "project-card.html" . }}{{ end }}</div>
+  {{ if gt (len $projects) 3 }}
+  <p class="more-projects"><a class="button" href="{{ "projects/" | relURL }}">More projects →</a></p>
+  {{ end }}
 </section>
 <section class="section">
   <div class="section-heading"><h2>Experience</h2><a href="{{ "experience/" | relURL }}">Details →</a></div>
