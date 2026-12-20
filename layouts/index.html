@@ -27,7 +27,7 @@
 {{ with where .Site.RegularPages "Section" "posts" }}
 <section class="section">
   <div class="section-heading"><h2>Latest articles</h2><a href="{{ "posts/" | relURL }}">All articles →</a></div>
-  <div class="post-list">{{ range first 4 . }}<article><p class="meta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}</div>
+  <div class="post-list">{{ range first 3 . }}<article><p class="meta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}</div>
 </section>
 
 {{ end }}
