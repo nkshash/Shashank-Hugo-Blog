@@ -1,7 +1,6 @@
 ---
 title: "Maths for Quant Finance, Part 1: Vectors, Matrices and Linear Transformations"
-date: 2026-11-28
-weight: 1
+date: 2026-11-26
 draft: false
 description: "Learning notes from MIT 18.02: the dot product, matrices as functions, determinants as area scaling, and why matrix multiplication is defined the way it is."
 math: true
