@@ -1,6 +1,6 @@
 ---
 title: "Maths for Quant Finance, Part 2: Span, Basis and Eigenvalues"
-date: 2026-12-21
+date: 2026-12-20
 weight: 2
 draft: false
 description: "Learning notes from MIT 18.02: linear independence, bases and changing coordinates, when a linear system has a solution, and how to find eigenvalues and eigenvectors."
