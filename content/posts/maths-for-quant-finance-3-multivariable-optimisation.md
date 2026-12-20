@@ -1,7 +1,6 @@
 ---
 title: "Maths for Quant Finance, Part 3: Gradients, Least Squares and Lagrange Multipliers"
 date: 2026-11-28
-weight: 3
 draft: false
 description: "Learning notes from MIT 18.02: partial derivatives, the gradient, finding maxima and minima, least-squares fitting, and constrained optimisation with Lagrange multipliers."
 math: true
