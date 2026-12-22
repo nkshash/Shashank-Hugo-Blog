@@ -5,6 +5,7 @@ weight: 5
 kicker: "Computer Vision"
 description: "Detecting vehicle license plates and reading them with deep learning, including photos taken in low light."
 tech: ["Python", "PyTorch", "YOLOv5", "TrOCR", "Zero-DCE", "OpenCV", "Hugging Face Transformers", "Gradio"]
+repo: "https://github.com/nkshash/licence-plate-detect/"
 ---
 
 ## Overview
