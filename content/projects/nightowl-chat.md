@@ -6,6 +6,7 @@ kicker: "Full-Stack Web"
 description: "A real-time chat app with group rooms, personal messages, online status and unread notifications."
 tech: ["React", "Redux", "Node.js", "Express", "Socket.IO", "MongoDB", "Mongoose", "Vite", "Docker"]
 demo: "https://www.youtube.com/watch?v=gCsgniy8RxU"
+repo : "https://github.com/nkshash/NightOwl-Chat-Webapp"
 ---
 
 ## Overview
