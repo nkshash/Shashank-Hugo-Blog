@@ -5,6 +5,7 @@ weight: 4
 kicker: "Optimization & Modelling"
 description: "Choosing how many plants of each type to build, balancing power output, economic cost and environmental impact with a genetic algorithm."
 tech: ["Python", "pymoo", "NSGA-II", "NumPy", "pandas", "Plotly", "Google Colab"]
+repo : "https://github.com/nkshash/optimization-project_multi"
 ---
 
 ## Overview
