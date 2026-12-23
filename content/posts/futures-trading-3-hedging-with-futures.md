@@ -4,6 +4,7 @@ date: 2026-12-23
 description: "What hedging is, why it beats waiting or selling, systematic versus unsystematic risk, hedging a single stock, beta (and how to compute it with SLOPE), hedging a portfolio with Nifty futures, lot sizing and hedge limits."
 tags: ["futures", "hedging", "beta", "portfolio", "risk"]
 math: true
+draft : true
 ---
 
 In [Part 1](futures-trading-1-futures-explained.md) we used futures to take a view. In this post we use them for the opposite purpose: to **remove** risk from a position you already hold. That is **hedging**. We cover single stocks first, then portfolios using **beta** and Nifty futures.
