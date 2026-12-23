@@ -4,6 +4,7 @@ date: 2026-12-23
 description: "Why margins exist, SPAN and exposure margin, daily mark to market, margin calls, the margin calculator, NRML, MIS, cover and bracket orders, spread margins and trailing stoploss, with worked examples."
 tags: ["futures", "margin", "mark to market", "risk management", "SPAN"]
 math: true
+draft : true
 ---
 
 In [Part 1](futures-trading-1-futures-explained.md) we saw that futures give leverage because you only deposit a small **margin**. This post explains why that margin exists, how profits and losses are settled **every day** (mark to market), what happens when your account runs low (a margin call), and how the margin you pay depends on what you tell the broker about your trade.
