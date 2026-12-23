@@ -1,6 +1,6 @@
 ---
 title: "Futures Trading, Part 3: Hedging with Futures"
-date: 2026-12-24
+date: 2026-12-23
 description: "What hedging is, why it beats waiting or selling, systematic versus unsystematic risk, hedging a single stock, beta (and how to compute it with SLOPE), hedging a portfolio with Nifty futures, lot sizing and hedge limits."
 tags: ["futures", "hedging", "beta", "portfolio", "risk"]
 math: true
