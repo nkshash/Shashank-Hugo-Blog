@@ -24,7 +24,7 @@ $$
 
 ABC is the **buyer** of the forward (it fears prices will rise). XYZ is the **seller** (it fears prices will fall). Each has the opposite view, which is why they can trade with each other.
 
-![Forward payoff on gold](forward_payoff.png)
+![Forward payoff on gold](/images/forward_payoff.png)
 
 There are only three outcomes on 9 Mar 2015.
 
@@ -154,7 +154,7 @@ $$
 
 If the margin were only Rs 7,000, leverage would be 42.2x and a fall of just **2.4%** would erase your capital. The same 2.4% move in your favour would nearly double it. **Leverage is a double-edged sword**, and the more of it you use, the less room you have for being wrong. (The author personally keeps leverage near 10 to 12 times.)
 
-![Spot versus futures return](images/spot_vs_futures_return.png)
+![Spot versus futures return](/images/spot_vs_futures_return.png)
 
 ---
 
@@ -168,7 +168,7 @@ $$
 
 For 2 lots of TCS at Rs 2,362 ($Q = 250$), every one-rupee move is worth Rs 250.
 
-![Futures payoff](images/futures_payoff.png)
+![Futures payoff](/images/futures_payoff.png)
 
 Two properties follow:
 
@@ -278,11 +278,11 @@ The longer the maturity, the larger the gap between fair and market price, becau
 
 **Premium and discount.** Futures above spot is a **premium** (called **contango** in commodities). Futures below spot is a **discount** (**backwardation**). At expiry the basis is zero: futures **converge** to spot. If you hold a position to expiry, the exchange squares it off at the spot price.
 
-![Basis convergence](images/basis_convergence.png)
+![Basis convergence](/images/basis_convergence.png)
 
 ### Cash and carry arbitrage
 
-Suppose Wipro spot is Rs 653, $r_f = 8.35\%$, 30 days to expiry, so fair value $= 653\times(1+0.0835\times30/365) \approx \text{Rs } 657.5$. If futures instead trade at **Rs 700**, they are expensive, and you can lock in the difference:
+Suppose Wipro spot is Rs 653, $ r_f = 8.35\% $, 30 days to expiry, so fair value $ = 653\times(1+0.0835\times30/365) \approx \text{Rs } 657.5 $. If futures instead trade at **Rs 700**, they are expensive, and you can lock in the difference:
 
 - **Buy spot at 653**, **sell futures at 700**.
 
@@ -292,7 +292,7 @@ Suppose Wipro spot is Rs 653, $r_f = 8.35\%$, 30 days to expiry, so fair value $
 | 645 | -8 | +55 | **+47** |
 | 715 | +62 | -15 | **+47** |
 
-![Cash and carry](images/cash_and_carry.png)
+![Cash and carry](/images/cash_and_carry.png)
 
 Whatever happens, the profit is 47 points (before costs). The rule for any spread: **buy the cheap leg, sell the expensive one.**
 
@@ -326,7 +326,7 @@ The module's five-trader example, with five traders and Nifty futures:
 | Thu | Vikram sells 25 and the buyers take them | 30 |
 | Fri | Vikram squares off 20 | 10 |
 
-![Open interest](images/open_interest_week.png)
+![Open interest](/images/open_interest_week.png)
 
 Rules:
 
@@ -368,12 +368,12 @@ OI gives a sense of the strength of each side, not a direction by itself. **Unus
 5. Shorting means sell first, buy later. In the spot market it is intraday only. In futures you can carry it overnight.
 6. Three expiries trade at any time. Rollover moves a position from one to the next.
 7. Impact cost measures liquidity. Nifty futures are among the cheapest contracts to trade.
-8. Fair value is $S\,[1 + r_f\,x/365 - d]$. Futures converge to spot at expiry, which makes cash and carry and calendar spreads possible.
+8. Fair value is $ S\,[1 + r_f\,x/365 - d] $. Futures converge to spot at expiry, which makes cash and carry and calendar spreads possible.
 9. OI counts open contracts and changes only when positions are opened or closed. Read it with price and volume.
 
 ## Try it yourself
 
 1. A stock futures lot is 500 shares at Rs 420, with 15% margin. Find the contract value, margin and leverage. How far must the stock fall before the margin is gone?
-2. Using the pricing formula with $r_f = 7\%$, spot 1,000, 45 days and a Rs 5 dividend expected inside the period, find the fair value of the futures. (Convert the dividend to a yield first.)
+2. Using the pricing formula with $ r_f = 7\% $, spot 1,000, 45 days and a Rs 5 dividend expected inside the period, find the fair value of the futures. (Convert the dividend to a yield first.)
 3. Spot is 1,000, futures trade at 1,020, and the fair value is 1,012. Describe the cash and carry trade. What is the locked-in gain per share before costs, and how much is left after paying the 12-point cost of carry?
 4. OI was 40 lakh. A trader with a long of 5 lakh sells to a new buyer, and another trader squares off a short of 3 lakh against a long. What is the OI now?
