@@ -109,9 +109,7 @@ He buys TCS futures instead of the stock:
 
 On 16 Dec TCS futures reach Rs 2,460. The trader can leave by **squaring off**: selling the contract he bought. A buyer is found, the position is "transferred", and the risk moves to the new holder.
 
-$$
-P\&L = (2460 - 2374.9)\times 125 = \text{Rs } 10{,}637.50
-$$
+$$ P\&L = (2460 - 2374.9)\times 125 = \text{Rs } 10{,}637.50 $$
 
 After the square off, the margin is released and the profit is credited **the same evening**. If he had held on until 23 Dec, when TCS futures were Rs 2,519.25, he would have made $(2519.25-2374.9)\times125 = \text{Rs } 18{,}043.75$. The person who bought from him at Rs 2,460 and held to 23 Dec would have made $(2519.25-2460)\times 125 = \text{Rs } 7{,}406.25$.
 
