@@ -1,6 +1,6 @@
 ---
 title: "Futures Trading, Part 1: From Forwards to Futures"
-date: 2026-12-24
+date: 2026-12-23
 description: "Forwards, futures contracts, leverage, payoffs, shorting, expiry and rollover, Nifty futures, impact cost, pricing, cash and carry, calendar spreads and open interest, with worked examples."
 tags: ["futures", "derivatives", "leverage", "pricing", "quant finance"]
 math: true
