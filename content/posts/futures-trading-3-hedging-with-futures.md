@@ -1,10 +1,10 @@
 ---
 title: "Futures Trading, Part 3: Hedging with Futures"
-date: 2026-12-23
+date: 2026-12-25
 description: "What hedging is, why it beats waiting or selling, systematic versus unsystematic risk, hedging a single stock, beta (and how to compute it with SLOPE), hedging a portfolio with Nifty futures, lot sizing and hedge limits."
 tags: ["futures", "hedging", "beta", "portfolio", "risk"]
 math: true
-draft : true
+draft : false
 ---
 
 In [Part 1](futures-trading-1-futures-explained.md) we used futures to take a view. In this post we use them for the opposite purpose: to **remove** risk from a position you already hold. That is **hedging**. We cover single stocks first, then portfolios using **beta** and Nifty futures.
@@ -57,7 +57,7 @@ Example: HCL announces lower revenues. HCL's price falls, but its competitors do
 
 **Research cited in the module says about 21 stocks give essentially all the available diversification.** Beyond that the risk curve is flat. What remains is **systematic risk**, which diversification cannot remove.
 
-![Diversification](images/diversification.png)
+![Diversification](/Shashank-Hugo-Blog/images/diversification.png)
 
 *(The curve above is illustrative, not data from the module. It shows the shape: company risk falls as you add stocks, market risk stays.)*
 
@@ -182,7 +182,7 @@ $$
 
 The two cancel. (The module shows 54,240 because it rounds the fall to 5.5% and uses beta 1.233 in one line, a typo for 1.223.)
 
-![Portfolio hedge](images/portfolio_hedge.png)
+![Portfolio hedge](/Shashank-Hugo-Blog/images/portfolio_hedge.png)
 
 With whole lots:
 
