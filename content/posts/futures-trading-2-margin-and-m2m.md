@@ -1,6 +1,6 @@
 ---
 title: "Futures Trading, Part 2: Margin and Mark to Market"
-date: 2026-12-23
+date: 2026-12-24
 description: "Why margins exist, SPAN and exposure margin, daily mark to market, margin calls, the margin calculator, NRML, MIS, cover and bracket orders, spread margins and trailing stoploss, with worked examples."
 tags: ["futures", "margin", "mark to market", "risk management", "SPAN"]
 math: true
