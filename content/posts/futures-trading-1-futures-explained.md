@@ -87,7 +87,7 @@ On 15 Dec 2014, TCS management warned about revenue growth for the December quar
 He buys TCS futures instead of the stock:
 
 - Futures price Rs 2,374.90, lot size 125, expiry 24 Dec 2014.
-- Contract value $= 125 \times 2{,}374.90 = \text{Rs } 296{,}862.50$.
+- Contract value: $125 \times 2{,}374.90 = \text{Rs }296{,}862.50$.
 
 **What happens when he presses "buy"** (all within seconds):
 
@@ -110,7 +110,7 @@ He buys TCS futures instead of the stock:
 
 On 16 Dec TCS futures reach Rs 2,460. The trader can leave by **squaring off**: selling the contract he bought. A buyer is found, the position is "transferred", and the risk moves to the new holder.
 
-P&L = (2460 - 2374.9)*125 = Rs. 10,637.50
+P&L = (₹2,460 − ₹2,374.90) × 125 = ₹10,637.50
 
 After the square off, the margin is released and the profit is credited **the same evening**. If he had held on until 23 Dec, when TCS futures were Rs 2,519.25, he would have made $(2519.25-2374.9)\times125 = \text{Rs } 18{,}043.75$. The person who bought from him at Rs 2,460 and held to 23 Dec would have made $(2519.25-2460)\times 125 = \text{Rs } 7{,}406.25$.
 
@@ -283,7 +283,7 @@ The longer the maturity, the larger the gap between fair and market price, becau
 
 ### Cash and carry arbitrage
 
-Suppose Wipro spot is Rs 653, $ r_f = 8.35\% $, 30 days to expiry, so fair value $ = 653\times(1+0.0835\times30/365) \approx \text{Rs } 657.5 $. If futures instead trade at **Rs 700**, they are expensive, and you can lock in the difference:
+Suppose Wipro spot is Rs 653, $r_f = 8.35\%$, 30 days to expiry, so fair value $653\times(1+0.0835\times30/365) \approx \text{Rs }657.5$. If futures instead trade at **Rs 700**, they are expensive, and you can lock in the difference:
 
 - **Buy spot at 653**, **sell futures at 700**.
 
@@ -369,12 +369,12 @@ OI gives a sense of the strength of each side, not a direction by itself. **Unus
 5. Shorting means sell first, buy later. In the spot market it is intraday only. In futures you can carry it overnight.
 6. Three expiries trade at any time. Rollover moves a position from one to the next.
 7. Impact cost measures liquidity. Nifty futures are among the cheapest contracts to trade.
-8. Fair value is $ S\,[1 + r_f\,x/365 - d] $. Futures converge to spot at expiry, which makes cash and carry and calendar spreads possible.
+8. Fair value is $S\left(1+r_f\frac{x}{365}-d\right)$. Futures converge to spot at expiry, which makes cash and carry and calendar spreads possible.
 9. OI counts open contracts and changes only when positions are opened or closed. Read it with price and volume.
 
 ## Try it yourself
 
 1. A stock futures lot is 500 shares at Rs 420, with 15% margin. Find the contract value, margin and leverage. How far must the stock fall before the margin is gone?
-2. Using the pricing formula with $ r_f = 7\% $, spot 1,000, 45 days and a Rs 5 dividend expected inside the period, find the fair value of the futures. (Convert the dividend to a yield first.)
+2. Using the pricing formula with $r_f = 7\%$, spot 1,000, 45 days and a Rs 5 dividend expected inside the period, find the fair value of the futures. (Convert the dividend to a yield first.)
 3. Spot is 1,000, futures trade at 1,020, and the fair value is 1,012. Describe the cash and carry trade. What is the locked-in gain per share before costs, and how much is left after paying the 12-point cost of carry?
 4. OI was 40 lakh. A trader with a long of 5 lakh sells to a new buyer, and another trader squares off a short of 3 lakh against a long. What is the OI now?
