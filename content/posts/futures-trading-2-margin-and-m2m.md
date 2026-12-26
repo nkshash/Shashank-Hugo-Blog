@@ -4,7 +4,7 @@ date: 2026-12-23
 description: "Why margins exist, SPAN and exposure margin, daily mark to market, margin calls, the margin calculator, NRML, MIS, cover and bracket orders, spread margins and trailing stoploss, with worked examples."
 tags: ["futures", "margin", "mark to market", "risk management", "SPAN"]
 math: true
-draft : true
+draft : false
 ---
 
 In [Part 1](futures-trading-1-futures-explained.md) we saw that futures give leverage because you only deposit a small **margin**. This post explains why that margin exists, how profits and losses are settled **every day** (mark to market), what happens when your account runs low (a margin call), and how the margin you pay depends on what you tell the broker about your trade.
@@ -87,7 +87,7 @@ The table follows the account day by day. *Cash* is the initial margin plus all 
 | 18 Dec | 938 | +3,250 | 29,159 | 29,312 | 17,588 | Above SPAN |
 | 19 Dec | exit 955 | +4,250 | **33,409** | | | Squared off |
 
-![HDFC cash versus SPAN](images/hdfc_cash_vs_span.png)
+![HDFC cash versus SPAN](/Shashank-Hugo-Blog/images/hdfc_cash_vs_span.png)
 
 Notice 12 Dec: cash (27,159) fell below the full requirement (29,062), but **stayed above SPAN** (17,438). The broker does not call you yet. Only SPAN, the maintenance margin, must be kept.
 
