@@ -1,4 +1,4 @@
-baseURL = "https://nkshash.github.io/Shashank-Hugo-Blog/"
+baseURL = "https://nkshash.github.io/"
 languageCode = "en-us"
 title = "Shashank Mishra | Quantitative Finance"
 enableRobotsTXT = true
