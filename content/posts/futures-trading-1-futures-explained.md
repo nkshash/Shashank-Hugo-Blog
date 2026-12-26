@@ -25,7 +25,7 @@ $$
 
 ABC is the **buyer** of the forward (it fears prices will rise). XYZ is the **seller** (it fears prices will fall). Each has the opposite view, which is why they can trade with each other.
 
-![Forward payoff on gold](/images/forward_payoff.png)
+![Forward payoff on gold](/Shashank-Hugo-Blog/images/forward_payoff.png)
 
 There are only three outcomes on 9 Mar 2015.
 
