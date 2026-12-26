@@ -45,10 +45,11 @@ enableRobotsTXT = true
   [markup.goldmark.renderer]
     unsafe = false
   [markup.goldmark.extensions.passthrough]
-    enable = true
-    [markup.goldmark.extensions.passthrough.delimiters]
-      block = [["$$", "$$"]]
-      inline = [["\\(", "\\)"]]
+  enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+  block = [['$$', '$$']]
+  inline = [['$', '$'], ['\(', '\)']]
   [markup.highlight]
     style = "github-dark"
     lineNos = false
