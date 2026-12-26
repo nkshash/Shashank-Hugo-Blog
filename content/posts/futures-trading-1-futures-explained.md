@@ -155,7 +155,7 @@ $$
 
 If the margin were only Rs 7,000, leverage would be 42.2x and a fall of just **2.4%** would erase your capital. The same 2.4% move in your favour would nearly double it. **Leverage is a double-edged sword**, and the more of it you use, the less room you have for being wrong. (The author personally keeps leverage near 10 to 12 times.)
 
-![Spot versus futures return](/images/spot_vs_futures_return.png)
+![Spot versus futures return](/Shashank-Hugo-Blog/images/spot_vs_futures_return.png)
 
 ---
 
@@ -169,7 +169,7 @@ $$
 
 For 2 lots of TCS at Rs 2,362 ($Q = 250$), every one-rupee move is worth Rs 250.
 
-![Futures payoff](/images/futures_payoff.png)
+![Futures payoff](/Shashank-Hugo-Blog/images/futures_payoff.png)
 
 Two properties follow:
 
@@ -279,7 +279,7 @@ The longer the maturity, the larger the gap between fair and market price, becau
 
 **Premium and discount.** Futures above spot is a **premium** (called **contango** in commodities). Futures below spot is a **discount** (**backwardation**). At expiry the basis is zero: futures **converge** to spot. If you hold a position to expiry, the exchange squares it off at the spot price.
 
-![Basis convergence](/images/basis_convergence.png)
+![Basis convergence](/Shashank-Hugo-Blog/images/basis_convergence.png)
 
 ### Cash and carry arbitrage
 
@@ -293,7 +293,7 @@ Suppose Wipro spot is Rs 653, $r_f = 8.35\%$, 30 days to expiry, so fair value $
 | 645 | -8 | +55 | **+47** |
 | 715 | +62 | -15 | **+47** |
 
-![Cash and carry](/images/cash_and_carry.png)
+![Cash and carry](/Shashank-Hugo-Blog/images/cash_and_carry.png)
 
 Whatever happens, the profit is 47 points (before costs). The rule for any spread: **buy the cheap leg, sell the expensive one.**
 
@@ -327,7 +327,7 @@ The module's five-trader example, with five traders and Nifty futures:
 | Thu | Vikram sells 25 and the buyers take them | 30 |
 | Fri | Vikram squares off 20 | 10 |
 
-![Open interest](/images/open_interest_week.png)
+![Open interest](/Shashank-Hugo-Blog/images/open_interest_week.png)
 
 Rules:
 
