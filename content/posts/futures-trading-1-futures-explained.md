@@ -4,7 +4,7 @@ date: 2026-12-23
 description: "Forwards, futures contracts, leverage, payoffs, shorting, expiry and rollover, Nifty futures, impact cost, pricing, cash and carry, calendar spreads and open interest, with worked examples."
 tags: ["futures", "derivatives", "leverage", "pricing", "quant finance"]
 math: true
-draft: true
+draft: false
 ---
 
 Futures are the simplest derivative that a trader can actually use every day. A **derivative** is a security whose value is derived from another asset, called the **underlying**: a stock, an index, a bond, a commodity or a currency. This post builds futures from the ground up, starting with their older cousin, the forward, and finishing with pricing and open interest. Part 2 covers margin and mark to market, and Part 3 covers hedging.
